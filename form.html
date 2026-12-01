@@ -12,25 +12,40 @@
     <hr>
     <form>
         <label>نام کاربری :</label>
-        <input type="text"> <br><br>
+        <input type="text" name="usename"> <br><br>
         <label>ایمیل :</label>
-        <input type="email"> <br><br>
+        <input type="email" name="email"> <br><br>
         <label>گذرواژه :</label>
-        <input type="password"> <br><br>
+        <input type="password" name="password"> <br><br>
         <label>تایید گذرواژه :</label>
-        <input type="password"> <br><br>
+        <input type="password" name="confirm_password"> <br><br>
         <label>سن :</label>
-        <input type="number"> <br><br>
+        <input type="number" name="age"> <br><br>
         <label>تاریخ تولد :</label>
-        <input type="date"> <br><br>
+        <input type="date" name="Date_of_Birth"> <br><br>
         <label> پایه تحصیلی :</label>
-        <select>
-            <option>دهم</option>
-            <option>یازدهم</option>
-            <option>دوازدهم</option>
+        <select name="Educational_Grade_Level">
+            <option value="10" >دهم</option>
+            <option value="11">یازدهم</option>
+            <option value="12">دوازدهم</option>
         </select> <br><br>
-        <input type="submit" value="ثبت نام">
+        <h3>لطفا مهارت خود را انتخاب کنید</h3>
+        <label> بازی سازی</label>
+        <input type="checkbox" name="Game_Developer">
+        <labe>هک و امنیت</labe>
+        <input type="checkbox" name="Hacking_and_Security">
+        <labe> هوش مصنوعی</labe>
+        <input type="checkbox" name="AI"> <br><br>
 
+        <h3>لطفا جنسیت خود را اتخاب کنید</h3>
+        <label>آقا</label>
+        <input type="radio" name="gender">
+        <label>خانم</label>
+        <input type="radio" name="gender">
+        <label> مایل نیستم بگویم😎</label>
+        <input type="radio" name="gender"> <br><br>
+
+        <input type="submit" value="ثبت نام" name="confirm_list">
     </form>
 </body>
 
